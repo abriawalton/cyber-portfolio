@@ -25,10 +25,10 @@ disqus_shortname:
 
 # Color settings (hex-codes without the leading hash-tag)
 color:
-  primary: dedbd2 #80B3FF
-  primary-rgb: "222,219,210" #"128,179,255"
-  secondary: edafb8 #FD6E8A
-  secondary-dark: 4a5759 #A2122F
+  primary: FAE5D3 #80B3FF
+  primary-rgb: "250, 229, 211" #"128,179,255"
+  secondary: 162456 #FD6E8A
+  secondary-dark: 000000 #A2122F
 
 # Footer settings
 footer:
