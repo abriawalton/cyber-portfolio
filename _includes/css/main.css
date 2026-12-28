@@ -108,13 +108,13 @@ header .intro-text .name {
     font-family: Montserrat,"Helvetica Neue",Helvetica,Arial,sans-serif;
     font-size: 2em;
     font-weight: 700;
-    color: #{{ site.color.secondary-dark }};
+    color: #162456;
 }
 
 header .intro-text .skills {
     font-size: 1.25em;
     font-weight: 300;
-    color: #{{ site.color.secondary-dark }};
+    color: #162456;
 }
 
 @media(min-width:768px) {
@@ -189,7 +189,7 @@ section h2 {
 }
 
 section.success {
-    color: #fff;
+    color: #162456;
     background: #{{ site.color.primary }};
 }
 
