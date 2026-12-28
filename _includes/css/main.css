@@ -515,7 +515,7 @@ footer .footer-below {
 }
 
 .resume-button {
-    color: #{{ site.color.secondary-dark }};
+    color: #162456;
     border-color: #{{ site.color.secondary-dark }};
 }
 
